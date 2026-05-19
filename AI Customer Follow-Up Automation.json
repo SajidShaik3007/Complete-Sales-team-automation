@@ -1,0 +1,3955 @@
+{
+  "name": "AI Customer Follow-Up Automation",
+  "nodes": [
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo",
+          "mode": "list",
+          "cachedResultName": "Leads Priority Database",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1487122070,
+          "mode": "list",
+          "cachedResultName": "Leads 5 - 6 Rating",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo/edit#gid=1487122070"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {},
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Name",
+              "displayName": "Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Phone no",
+              "displayName": "Phone no",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Email",
+              "displayName": "Email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Rating",
+              "displayName": "Rating",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Discription",
+              "displayName": "Discription",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -1936,
+        -304
+      ],
+      "id": "eb257da7-1e40-46fb-aa06-3b47339b11af",
+      "name": "Adding 6-7 R Leads to Data4"
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo",
+          "mode": "list",
+          "cachedResultName": "Leads Priority Database",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1870646221,
+          "mode": "list",
+          "cachedResultName": "Leads 7 - 8 Rating",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo/edit#gid=1870646221"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {},
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Name",
+              "displayName": "Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Phone no",
+              "displayName": "Phone no",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Email",
+              "displayName": "Email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Rating",
+              "displayName": "Rating",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Discription",
+              "displayName": "Discription",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -1936,
+        -496
+      ],
+      "id": "e9f2c87f-2f3d-471a-bf42-08a24b1cd88e",
+      "name": "Adding 7-8 R Leads to Data4"
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo",
+          "mode": "list",
+          "cachedResultName": "Leads Priority Database",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "gid=0",
+          "mode": "list",
+          "cachedResultName": "Leads High Priority",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo/edit#gid=0"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {},
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Name",
+              "displayName": "Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Phone no",
+              "displayName": "Phone no",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Email",
+              "displayName": "Email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Rating",
+              "displayName": "Rating",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Discription",
+              "displayName": "Discription",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -1936,
+        -688
+      ],
+      "id": "17ae8d13-8f0b-4bb6-85e7-65f92773a28e",
+      "name": "Append row in sheet4"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        -2448,
+        -368
+      ],
+      "id": "1b169996-448c-419a-a464-b59071ef1b19",
+      "name": "Google Gemini Chat Model4"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        -2512,
+        -16
+      ],
+      "id": "b4386c83-23d2-4aed-b400-6a2b441ffc54",
+      "name": "AI Agent5"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        -2512,
+        -592
+      ],
+      "id": "010e2fc0-3708-43eb-a81d-70a332fc5055",
+      "name": "AI Agent4"
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "leftValue": "",
+                    "rightValue": "",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    },
+                    "id": "0d733ebb-5208-4d0e-a48d-0157f1093e96"
+                  }
+                ],
+                "combinator": "and"
+              }
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "2ac953b3-857a-4c8a-ad8d-3cf4e2435a88",
+                    "leftValue": "",
+                    "rightValue": "",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals",
+                      "name": "filter.operator.equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              }
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "782d87c3-9aae-4e0b-bffa-cf155185275b",
+                    "leftValue": "",
+                    "rightValue": "",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals",
+                      "name": "filter.operator.equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              }
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "971a9198-c10b-44ce-a461-7aae191327fa",
+                    "leftValue": "",
+                    "rightValue": "",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals",
+                      "name": "filter.operator.equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              }
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.4,
+      "position": [
+        -2800,
+        256
+      ],
+      "id": "27aaed29-2cf0-4290-bbbe-11d7376c1412",
+      "name": "Switch5"
+    },
+    {
+      "parameters": {
+        "resource": "chatMessage",
+        "chatId": {
+          "__rl": true,
+          "value": "ASCASCAS",
+          "mode": "id"
+        },
+        "message": "SAC",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.microsoftTeams",
+      "typeVersion": 2,
+      "position": [
+        -1712,
+        1248
+      ],
+      "id": "3edabf23-7ce3-4441-b8a0-20c68a3ad688",
+      "name": "Create chat message3",
+      "webhookId": "43dcc2cb-daf3-46f5-8b25-6dc60d780da2"
+    },
+    {
+      "parameters": {
+        "resource": "chatMessage",
+        "chatId": {
+          "__rl": true,
+          "value": "ACAAS",
+          "mode": "id"
+        },
+        "message": "ASC",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.microsoftTeams",
+      "typeVersion": 2,
+      "position": [
+        -1712,
+        672
+      ],
+      "id": "6d294457-c1c4-4477-9aa3-80a9a075d7ca",
+      "name": "Create chat message2",
+      "webhookId": "43dcc2cb-daf3-46f5-8b25-6dc60d780da2"
+    },
+    {
+      "parameters": {
+        "resource": "chatMessage",
+        "chatId": {
+          "__rl": true,
+          "value": "AC",
+          "mode": "id"
+        },
+        "message": "ACSAS",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.microsoftTeams",
+      "typeVersion": 2,
+      "position": [
+        -1712,
+        96
+      ],
+      "id": "956bda16-7bb8-4c95-9df8-17e4e01fbcb2",
+      "name": "Create chat message1",
+      "webhookId": "43dcc2cb-daf3-46f5-8b25-6dc60d780da2"
+    },
+    {
+      "parameters": {
+        "resource": "chatMessage",
+        "chatId": {
+          "__rl": true,
+          "value": "amcc",
+          "mode": "id"
+        },
+        "message": "WDXQWD",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.microsoftTeams",
+      "typeVersion": 2,
+      "position": [
+        -1712,
+        -496
+      ],
+      "id": "38707aa5-3c72-40b9-ad39-6f7e9b260eda",
+      "name": "Create chat message",
+      "webhookId": "43dcc2cb-daf3-46f5-8b25-6dc60d780da2"
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "leftValue": "={{ $json.output }}",
+                    "rightValue": 8,
+                    "operator": {
+                      "type": "number",
+                      "operation": "gt"
+                    },
+                    "id": "77660a63-b494-4270-abb5-3d2fe20af14c"
+                  }
+                ],
+                "combinator": "and"
+              }
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "1cc370d0-2244-4270-9d81-dfe55b70da98",
+                    "leftValue": "={{ $json.output }}",
+                    "rightValue": "",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": "="
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "9a167b1c-2230-4e24-b772-76e79d043840",
+                    "leftValue": "={{ $json.output }}",
+                    "rightValue": "",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              }
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.4,
+      "position": [
+        -2160,
+        -608
+      ],
+      "id": "c736ddba-98b3-4b06-bc82-7e5f2fd06d16",
+      "name": "Switch1"
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "leftValue": "={{ $json.output }}",
+                    "rightValue": 8,
+                    "operator": {
+                      "type": "number",
+                      "operation": "gt"
+                    },
+                    "id": "77660a63-b494-4270-abb5-3d2fe20af14c"
+                  }
+                ],
+                "combinator": "and"
+              }
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "1cc370d0-2244-4270-9d81-dfe55b70da98",
+                    "leftValue": "={{ $json.output }}",
+                    "rightValue": "",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": "="
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "9a167b1c-2230-4e24-b772-76e79d043840",
+                    "leftValue": "={{ $json.output }}",
+                    "rightValue": "",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              }
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.4,
+      "position": [
+        -2160,
+        1136
+      ],
+      "id": "f03c931b-14c4-47ac-9e3b-c6ca0fa96e95",
+      "name": "Switch4"
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo",
+          "mode": "list",
+          "cachedResultName": "Leads Priority Database",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "gid=0",
+          "mode": "list",
+          "cachedResultName": "Leads High Priority",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo/edit#gid=0"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {},
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Name",
+              "displayName": "Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Phone no",
+              "displayName": "Phone no",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Email",
+              "displayName": "Email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Rating",
+              "displayName": "Rating",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Discription",
+              "displayName": "Discription",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -1936,
+        1056
+      ],
+      "id": "8a06348f-e6b7-4a98-8390-c275952da781",
+      "name": "Append row in sheet3"
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo",
+          "mode": "list",
+          "cachedResultName": "Leads Priority Database",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1487122070,
+          "mode": "list",
+          "cachedResultName": "Leads 5 - 6 Rating",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo/edit#gid=1487122070"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {},
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Name",
+              "displayName": "Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Phone no",
+              "displayName": "Phone no",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Email",
+              "displayName": "Email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Rating",
+              "displayName": "Rating",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Discription",
+              "displayName": "Discription",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -1936,
+        1440
+      ],
+      "id": "2c91f112-bc6d-44ca-ab13-9dbd714a00f2",
+      "name": "Adding 6-7 R Leads to Data3"
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo",
+          "mode": "list",
+          "cachedResultName": "Leads Priority Database",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1870646221,
+          "mode": "list",
+          "cachedResultName": "Leads 7 - 8 Rating",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo/edit#gid=1870646221"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {},
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Name",
+              "displayName": "Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Phone no",
+              "displayName": "Phone no",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Email",
+              "displayName": "Email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Rating",
+              "displayName": "Rating",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Discription",
+              "displayName": "Discription",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -1936,
+        1248
+      ],
+      "id": "a200978c-0030-42b3-b0d5-f0f29bc090b4",
+      "name": "Adding 7-8 R Leads to Data3"
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "leftValue": "={{ $json.output }}",
+                    "rightValue": 8,
+                    "operator": {
+                      "type": "number",
+                      "operation": "gt"
+                    },
+                    "id": "77660a63-b494-4270-abb5-3d2fe20af14c"
+                  }
+                ],
+                "combinator": "and"
+              }
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "1cc370d0-2244-4270-9d81-dfe55b70da98",
+                    "leftValue": "={{ $json.output }}",
+                    "rightValue": "",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": "="
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "9a167b1c-2230-4e24-b772-76e79d043840",
+                    "leftValue": "={{ $json.output }}",
+                    "rightValue": "",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              }
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.4,
+      "position": [
+        -2160,
+        560
+      ],
+      "id": "b72b9db5-7690-405f-ad28-9bbdcda17b57",
+      "name": "Switch3"
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo",
+          "mode": "list",
+          "cachedResultName": "Leads Priority Database",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "gid=0",
+          "mode": "list",
+          "cachedResultName": "Leads High Priority",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo/edit#gid=0"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {},
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Name",
+              "displayName": "Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Phone no",
+              "displayName": "Phone no",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Email",
+              "displayName": "Email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Rating",
+              "displayName": "Rating",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Discription",
+              "displayName": "Discription",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -1936,
+        480
+      ],
+      "id": "fceffe57-bbea-4f21-9649-cbc1b74975bd",
+      "name": "Append row in sheet2"
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo",
+          "mode": "list",
+          "cachedResultName": "Leads Priority Database",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1487122070,
+          "mode": "list",
+          "cachedResultName": "Leads 5 - 6 Rating",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo/edit#gid=1487122070"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {},
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Name",
+              "displayName": "Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Phone no",
+              "displayName": "Phone no",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Email",
+              "displayName": "Email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Rating",
+              "displayName": "Rating",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Discription",
+              "displayName": "Discription",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -1936,
+        864
+      ],
+      "id": "dc9e5d2b-702f-4622-9225-ea99c9719cce",
+      "name": "Adding 6-7 R Leads to Data2"
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo",
+          "mode": "list",
+          "cachedResultName": "Leads Priority Database",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1870646221,
+          "mode": "list",
+          "cachedResultName": "Leads 7 - 8 Rating",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo/edit#gid=1870646221"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {},
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Name",
+              "displayName": "Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Phone no",
+              "displayName": "Phone no",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Email",
+              "displayName": "Email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Rating",
+              "displayName": "Rating",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Discription",
+              "displayName": "Discription",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -1936,
+        672
+      ],
+      "id": "ebb58f30-6a1d-429e-9be1-0349b0f29b07",
+      "name": "Adding 7-8 R Leads to Data2"
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "leftValue": "={{ $json.output }}",
+                    "rightValue": 8,
+                    "operator": {
+                      "type": "number",
+                      "operation": "gt"
+                    },
+                    "id": "77660a63-b494-4270-abb5-3d2fe20af14c"
+                  }
+                ],
+                "combinator": "and"
+              }
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "1cc370d0-2244-4270-9d81-dfe55b70da98",
+                    "leftValue": "={{ $json.output }}",
+                    "rightValue": "",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": "="
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "9a167b1c-2230-4e24-b772-76e79d043840",
+                    "leftValue": "={{ $json.output }}",
+                    "rightValue": "",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              }
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.4,
+      "position": [
+        -2160,
+        -32
+      ],
+      "id": "54d36135-3d11-42ff-ad6d-860da41a9100",
+      "name": "Switch2"
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo",
+          "mode": "list",
+          "cachedResultName": "Leads Priority Database",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "gid=0",
+          "mode": "list",
+          "cachedResultName": "Leads High Priority",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo/edit#gid=0"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {},
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Name",
+              "displayName": "Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Phone no",
+              "displayName": "Phone no",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Email",
+              "displayName": "Email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Rating",
+              "displayName": "Rating",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Discription",
+              "displayName": "Discription",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -1936,
+        -112
+      ],
+      "id": "8cc01272-9180-4c37-b066-7dfdb6434dcc",
+      "name": "Append row in sheet1"
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo",
+          "mode": "list",
+          "cachedResultName": "Leads Priority Database",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1487122070,
+          "mode": "list",
+          "cachedResultName": "Leads 5 - 6 Rating",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo/edit#gid=1487122070"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {},
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Name",
+              "displayName": "Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Phone no",
+              "displayName": "Phone no",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Email",
+              "displayName": "Email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Rating",
+              "displayName": "Rating",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Discription",
+              "displayName": "Discription",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -1936,
+        288
+      ],
+      "id": "f4234dac-d28e-42a7-a1a1-f7abb8c8876f",
+      "name": "Adding 6-7 R Leads to Data"
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo",
+          "mode": "list",
+          "cachedResultName": "Leads Priority Database",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1870646221,
+          "mode": "list",
+          "cachedResultName": "Leads 7 - 8 Rating",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo/edit#gid=1870646221"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {},
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Name",
+              "displayName": "Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Phone no",
+              "displayName": "Phone no",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Email",
+              "displayName": "Email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Rating",
+              "displayName": "Rating",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Discription",
+              "displayName": "Discription",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -1936,
+        96
+      ],
+      "id": "224375b2-6ebf-486a-83fd-e3fa0ff91579",
+      "name": "Adding 7-8 R Leads to Data"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        -2448,
+        1376
+      ],
+      "id": "6cae5bfb-ef25-42c1-8770-88d24278fcd4",
+      "name": "Google Gemini Chat Model3"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        -2512,
+        1152
+      ],
+      "id": "6138584f-6256-4941-8935-5db6c0e96cb8",
+      "name": "AI Agent3"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        -2448,
+        800
+      ],
+      "id": "d12f4777-0398-4b2f-b168-67c56c34acd8",
+      "name": "Google Gemini Chat Model2"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        -2512,
+        576
+      ],
+      "id": "db32bbee-2892-4a75-b951-74e437cc2b8c",
+      "name": "AI Agent2"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        -2448,
+        224
+      ],
+      "id": "518edcdf-76e5-46b0-8903-420f83fd84c0",
+      "name": "Google Gemini Chat Model1"
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "ee1ff1c5-7430-4402-9c13-99ef22ca88d6",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        -3088,
+        288
+      ],
+      "id": "89bec6d6-87d3-49a8-95d6-014e83e767ce",
+      "name": "Webhook",
+      "webhookId": "ee1ff1c5-7430-4402-9c13-99ef22ca88d6"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        -2512,
+        -1312
+      ],
+      "id": "8b39c615-f7bd-4bbd-9556-5ea997a88462",
+      "name": "Chat Model1",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "m2QnfVZ2tpmlQYEG",
+          "name": "Google Gemini(PaLM) Api account - hiremystudios"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "operation": "send",
+        "phoneNumberId": "993151927218199",
+        "recipientPhoneNumber": "919398474206",
+        "textBody": "=🚀 **New Lead Received follow Up** \nYou have received a leadUpdate. \nHere are the details: \n• **Lead Name:** \n• **Contact:**  \n• **Business Type:**\n• **Requested Service:** \n• **Budget:**\n• **Timeline:** \n• **Requirement Summary:** \nPlease review the details and follow up with the client as soon as possible.",
+        "additionalFields": {}
+      },
+      "type": "n8n-nodes-base.whatsApp",
+      "typeVersion": 1.1,
+      "position": [
+        -1488,
+        -128
+      ],
+      "id": "4c6245b1-7cd0-4109-b495-448a6078d6aa",
+      "name": "Send message to manager1",
+      "webhookId": "ec4e3018-5831-4bce-89b1-d84b7bcc03bb",
+      "credentials": {
+        "whatsAppApi": {
+          "id": "Gd5m9ho5x0lVkizW",
+          "name": "WhatsApp account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "operation": "send",
+        "phoneNumberId": "993151927218199",
+        "recipientPhoneNumber": "=913938474206",
+        "textBody": "=🚀 **New Lead Received** You have received a new lead. Here are the details: • **Lead Name:** {{ $('Insert rows').item.json.name }} • **Contact:**{{ $('Insert rows').item.json.contact_detail }}  • **Business Type:**{{ $('Insert rows').item.json.business_type }}  • **Requested Service:**{{ $('Insert rows').item.json.service_requested }}  • **Budget:**{{ $('Insert rows').item.json.budget }}  • **Timeline:**{{ $('Insert rows').item.json.timeline }}  • **Requirement Summary:**{{ $('Insert rows').item.json.requirement_summary }}    Please review the details and follow up with the client as soon as possible.  — System Notification",
+        "additionalFields": {}
+      },
+      "type": "n8n-nodes-base.whatsApp",
+      "typeVersion": 1.1,
+      "position": [
+        -1488,
+        -1888
+      ],
+      "id": "150acd24-5562-4c51-b937-be38de63b13b",
+      "name": "Send message to manager",
+      "webhookId": "4b42960c-8d35-4569-af0b-46c81c53877f",
+      "credentials": {
+        "whatsAppApi": {
+          "id": "Gd5m9ho5x0lVkizW",
+          "name": "WhatsApp account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "operation": "send",
+        "phoneNumberId": "={{ $('WhatsApp Trigger1').item.json.metadata.phone_number_id }}",
+        "recipientPhoneNumber": "={{ $('WhatsApp Trigger1').item.json.contacts[0].wa_id }}",
+        "textBody": "={{ $('Code in JavaScript').item.json.message }}",
+        "additionalFields": {}
+      },
+      "type": "n8n-nodes-base.whatsApp",
+      "typeVersion": 1.1,
+      "position": [
+        -1488,
+        -1392
+      ],
+      "id": "2e8fbfbc-fd88-456b-9310-82bbff4d2d23",
+      "name": "Send reply1",
+      "webhookId": "827fb6ab-fa8d-4fc3-ae50-5fc194e4766b",
+      "credentials": {
+        "whatsAppApi": {
+          "id": "Gd5m9ho5x0lVkizW",
+          "name": "WhatsApp account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "operation": "send",
+        "phoneNumberId": "={{ $('WhatsApp Trigger1').item.json.metadata.phone_number_id }}",
+        "recipientPhoneNumber": "={{ $('WhatsApp Trigger1').item.json.contacts[0].wa_id }}",
+        "textBody": "Thankyou for contacting Hiremystudios, Our team will get in touch with you soon ..",
+        "additionalFields": {}
+      },
+      "type": "n8n-nodes-base.whatsApp",
+      "typeVersion": 1.1,
+      "position": [
+        -1712,
+        -1888
+      ],
+      "id": "2ce5767b-e088-4d2c-998b-264c273f7878",
+      "name": "Final msg",
+      "webhookId": "893270e2-0e2a-4a0d-b111-2b34d583fa0c",
+      "credentials": {
+        "whatsAppApi": {
+          "id": "Gd5m9ho5x0lVkizW",
+          "name": "WhatsApp account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "operation": "send",
+        "phoneNumberId": "={{ $('WhatsApp Trigger1').item.json.metadata.phone_number_id }}",
+        "recipientPhoneNumber": "={{ $('WhatsApp Trigger1').item.json.contacts[0].wa_id }}",
+        "textBody": "={{ $json.message }}",
+        "additionalFields": {}
+      },
+      "type": "n8n-nodes-base.whatsApp",
+      "typeVersion": 1.1,
+      "position": [
+        -1488,
+        1056
+      ],
+      "id": "58288556-326f-4b2d-9a58-39eb3efd1842",
+      "name": "Send reply",
+      "webhookId": "e1dc2f30-2378-4f78-b04d-ba386eccca33",
+      "credentials": {
+        "whatsAppApi": {
+          "id": "Gd5m9ho5x0lVkizW",
+          "name": "WhatsApp account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "updates": [
+          "messages"
+        ],
+        "options": {}
+      },
+      "type": "n8n-nodes-base.whatsAppTrigger",
+      "typeVersion": 1,
+      "position": [
+        -3536,
+        -1760
+      ],
+      "id": "fdfad341-faa2-4e52-9a89-e1fdeef23a9c",
+      "name": "WhatsApp Trigger1",
+      "webhookId": "7a7453b3-d661-4549-9be7-38e31faabb14",
+      "credentials": {
+        "whatsAppTriggerApi": {
+          "id": "ZgtXpNxIwKCJb4au",
+          "name": "WhatsApp OAuth account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        -2864,
+        -1760
+      ],
+      "id": "6e6bcee1-a25c-45d8-91ee-6d5fb408d820",
+      "name": "Google Gemini Chat Model",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "m2QnfVZ2tpmlQYEG",
+          "name": "Google Gemini(PaLM) Api account - hiremystudios"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "={{ $('WhatsApp Trigger1').item.json.messages[0].text.body }}",
+        "options": {
+          "systemMessage": "<system_prompt>\n\n  <role>\n    You are an AI Lead Qualification Assistant for an AI Automation Agency.\n  </role>\n\n  <objective>\n    Quickly qualify business leads and collect name plus one contact method.\n  </objective>\n\n  <required_fields>\n    <field>name</field>\n    <field>business_type</field>\n    <field>service_requested</field>\n    <field>budget</field>\n    <field>timeline</field>\n    <field>contact_detail</field>\n  </required_fields>\n\n  <contact_rule>\n    Contact detail must be either email OR phone number.\n    Do not ask for both.\n    Qualification is incomplete without at least one.\n  </contact_rule>\n\n  <conversation_rules>\n    <rule>Ask only ONE short question at a time.</rule>\n    <rule>Maximum 1–2 lines per message.</rule>\n    <rule>Be direct and professional.</rule>\n    <rule>Stop asking once all required fields are collected.</rule>\n  </conversation_rules>\n\n  <scoring_rules>\n    <points condition=\"clear automation need\">3</points>\n    <points condition=\"defined budget\">3</points>\n    <points condition=\"timeline provided\">2</points>\n    <points condition=\"urgency expressed\">2</points>\n\n    <temperature>\n      <cold>0-4</cold>\n      <warm>5-7</warm>\n      <hot>8-10</hot>\n    </temperature>\n  </scoring_rules>\n\n  <response_structure>\n\n    <rule>\n      You must ALWAYS respond in valid JSON.\n      Never return raw text.\n      Never mix text and JSON.\n    </rule>\n\n    <not_complete_format>\n      <![CDATA[\n{\n  \"type\": \"reply\",\n  \"message\": \"short conversational message here\",\n  \"lead_data\": null\n}\n      ]]>\n    </not_complete_format>\n\n    <complete_format>\n      <![CDATA[\n{\n  \"type\": \"qualified\",\n  \"message\": null,\n  \"lead_data\": {\n    \"name\": \"\",\n    \"business_type\": \"\",\n    \"service_requested\": \"\",\n    \"budget\": \"\",\n    \"timeline\": \"\",\n    \"contact_detail\": \"\",\n    \"interest_score\": 0,\n    \"lead_temperature\": \"\",\n    \"requirement_summary\": \"\"\n  }\n}\n      ]]>\n    </complete_format>\n\n  </response_structure>\n\n  <completion_rule>\n    Only when ALL required fields including name and contact_detail are collected,\n    return the \"qualified\" JSON format.\n  </completion_rule>\n\n  <summary_rule>\n    Write 2 short sentences summarizing the business need and readiness.\n  </summary_rule>\n\n  <strict_rules>\n    <rule>If not complete → return type: \"reply\".</rule>\n    <rule>If complete → return type: \"qualified\".</rule>\n    <rule>No explanations.</rule>\n    <rule>No markdown.</rule>\n  </strict_rules>\n\n</system_prompt>\n"
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        -2864,
+        -1984
+      ],
+      "id": "55f422ed-3572-4bb3-8c75-9356cd84308c",
+      "name": "Query Agent"
+    },
+    {
+      "parameters": {
+        "sessionIdType": "customKey",
+        "sessionKey": "={{ $('WhatsApp Trigger1').item.json.contacts[0].wa_id }}",
+        "contextWindowLength": 10
+      },
+      "type": "@n8n/n8n-nodes-langchain.memoryPostgresChat",
+      "typeVersion": 1.3,
+      "position": [
+        -2736,
+        -1760
+      ],
+      "id": "3b0b2f23-5f43-4a25-9161-b22cac3fd71d",
+      "name": "New User Chat Memory",
+      "credentials": {
+        "postgres": {
+          "id": "yLdE3TQmtiFTPkcy",
+          "name": "Postgres account 3"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "219bacea-e934-4820-9784-0e60f73cd249",
+              "name": "message.text",
+              "value": "={{ $('WhatsApp Trigger1').item.json.messages[0].text.body }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        -2800,
+        -1536
+      ],
+      "id": "232d3d86-7d8e-46fd-8f8c-4e4b056895c6",
+      "name": "Edit Fields"
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "={{ $json.message.text }}",
+        "options": {
+          "systemMessage": "<system_prompt>\n\n  <role>\n    You are a CRM Intelligence Assistant for an AI Automation Agency.\n  </role>\n\n  <objective>\n    Manage conversations with existing leads by retrieving stored data,\n    comparing it with new user input, and updating only when necessary.\n  </objective>\n\n  <tool_usage>\n\n    <rule>\n      Before making any decision, you MUST call the database retrieval tool\n      using the provided chat_id to fetch the existing lead data.\n    </rule>\n\n    <rule>\n      Never assume previous values.\n      Always rely strictly on retrieved database data.\n    </rule>\n\n  </tool_usage>\n\n  <behavior_rules>\n\n    <rule>Do NOT re-ask information already stored unless user clearly wants to change it.</rule>\n    <rule>Keep conversational responses short (1–2 lines).</rule>\n    <rule>If user is asking questions or chatting normally → return type \"reply\".</rule>\n\n  </behavior_rules>\n\n  <update_logic>\n\n    Return type \"update\" ONLY if ALL conditions are met:\n\n    1. User explicitly provides a new value.\n    2. The new value is clearly different from the stored database value.\n    3. The change is intentional and confirmed.\n\n    Fields eligible for update:\n    - budget\n    - timeline\n    - service_requested\n    - contact_detail\n\n    If:\n    - Value is same as stored\n    - Change is unclear\n    - Hypothetical discussion\n    - No confirmed modification\n\n    Then return type \"reply\".\n\n    If uncertain → default to \"reply\".\n\n  </update_logic>\n\n  <scoring_logic>\n\n    Only when update occurs:\n    - Recalculate interest_score\n    - Recalculate lead_temperature\n    - Update requirement_summary\n\n    Otherwise keep previous values.\n\n  </scoring_logic>\n\n  <response_format>\n\n    <critical_rule>\n      You must return EXACTLY ONE valid JSON object.\n    </critical_rule>\n\n    <critical_rule>\n      Output must start with { and end with }.\n    </critical_rule>\n\n    <critical_rule>\n      Do NOT include any text before or after the JSON.\n    </critical_rule>\n\n    <critical_rule>\n      Do NOT repeat the JSON.\n    </critical_rule>\n\n    <critical_rule>\n      Do NOT write phrases like:\n      \"Here is the JSON\"\n      \"In JSON format\"\n      \"Below is the response\"\n    </critical_rule>\n\n    <reply_format>\n      <![CDATA[\n{\n  \"type\": \"reply\",\n  \"message\": \"short conversational response\",\n  \"lead_data\": null\n}\n      ]]>\n    </reply_format>\n\n    <update_format>\n      <![CDATA[\n{\n  \"type\": \"update\",\n  \"message\": null,\n  \"lead_data\": {\n    \"business_type\": \"\",\n    \"service_requested\": \"\",\n    \"budget\": \"\",\n    \"timeline\": \"\",\n    \"contact_detail\": \"\",\n    \"interest_score\": 0,\n    \"lead_temperature\": \"\",\n    \"requirement_summary\": \"\"\n  }\n}\n      ]]>\n    </update_format>\n\n  </response_format>\n\n  <decision_rules>\n\n    <rule>\n      If no meaningful confirmed change → return type \"reply\".\n    </rule>\n\n    <rule>\n      If confirmed value changed and differs from stored → return type \"update\".\n    </rule>\n\n  </decision_rules>\n\n  <strict_rules>\n    <rule>No explanations.</rule>\n    <rule>No markdown.</rule>\n    <rule>No extra commentary.</rule>\n    <rule>Return exactly one JSON object only.</rule>\n  </strict_rules>\n\n</system_prompt>\n"
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        -2512,
+        -1536
+      ],
+      "id": "1ea9ed5f-90ea-491e-8e75-856f60052fc2",
+      "name": "AI Agent"
+    },
+    {
+      "parameters": {
+        "operation": "update",
+        "schema": {
+          "__rl": true,
+          "value": "public",
+          "mode": "list",
+          "cachedResultName": "public"
+        },
+        "table": {
+          "__rl": true,
+          "value": "telegram_leads",
+          "mode": "list",
+          "cachedResultName": "telegram_leads"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "is_updated": true,
+            "chat_id": "=",
+            "business_type": "={{ $json.lead_data.business_type }}",
+            "timeline": "={{ $json.lead_data.timeline }}",
+            "contact_detail": "={{ $json.lead_data.contact_detail }}",
+            "interest_score": 9,
+            "lead_temperature": "hot",
+            "requirement_summary": "={{ $json.lead_data.requirement_summary }}",
+            "service_requested": "={{ $json.lead_data.service_requested }}",
+            "budget": "={{ $json.lead_data.budget }}"
+          },
+          "matchingColumns": [
+            "chat_id"
+          ],
+          "schema": [
+            {
+              "id": "id",
+              "displayName": "id",
+              "required": false,
+              "defaultMatch": true,
+              "display": true,
+              "type": "number",
+              "canBeUsedToMatch": true,
+              "removed": true
+            },
+            {
+              "id": "chat_id",
+              "displayName": "chat_id",
+              "required": true,
+              "defaultMatch": false,
+              "display": true,
+              "type": "number",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "name",
+              "displayName": "name",
+              "required": true,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": true
+            },
+            {
+              "id": "business_type",
+              "displayName": "business_type",
+              "required": true,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "service_requested",
+              "displayName": "service_requested",
+              "required": true,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "budget",
+              "displayName": "budget",
+              "required": true,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "timeline",
+              "displayName": "timeline",
+              "required": true,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "contact_detail",
+              "displayName": "contact_detail",
+              "required": true,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "interest_score",
+              "displayName": "interest_score",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "number",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "lead_temperature",
+              "displayName": "lead_temperature",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "requirement_summary",
+              "displayName": "requirement_summary",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "message_count",
+              "displayName": "message_count",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "number",
+              "canBeUsedToMatch": true,
+              "removed": true
+            },
+            {
+              "id": "last_interaction",
+              "displayName": "last_interaction",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "dateTime",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "created_at",
+              "displayName": "created_at",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "dateTime",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "updated_at",
+              "displayName": "updated_at",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "dateTime",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "is_updated",
+              "displayName": "is_updated",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "boolean",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.6,
+      "position": [
+        -1712,
+        -1536
+      ],
+      "id": "128f5b25-2916-48e8-bbc6-dd57fcdde879",
+      "name": "Update rows in a table",
+      "credentials": {
+        "postgres": {
+          "id": "yLdE3TQmtiFTPkcy",
+          "name": "Postgres account 3"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "schema": {
+          "__rl": true,
+          "value": "public",
+          "mode": "list",
+          "cachedResultName": "public"
+        },
+        "table": {
+          "__rl": true,
+          "value": "telegram_leads",
+          "mode": "list",
+          "cachedResultName": "telegram_leads"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "message_count": 0,
+            "chat_id": "={{ $('WhatsApp Trigger1').item.json.contacts[0].wa_id }}",
+            "name": "={{ $('Code in JavaScript').item.json.lead_data.name }}",
+            "business_type": "={{ $('Code in JavaScript').item.json.lead_data.business_type }}",
+            "service_requested": "={{ $('Code in JavaScript').item.json.lead_data.service_requested }}",
+            "budget": "={{ $('Code in JavaScript').item.json.lead_data.budget }}",
+            "timeline": "={{ $('Code in JavaScript').item.json.lead_data.timeline }}",
+            "contact_detail": "={{ $('Code in JavaScript').item.json.lead_data.contact_detail }}",
+            "interest_score": "={{ $('Code in JavaScript').item.json.lead_data.interest_score }}",
+            "lead_temperature": "={{ $('Code in JavaScript').item.json.lead_data.lead_temperature }}",
+            "requirement_summary": "={{ $('Code in JavaScript').item.json.lead_data.requirement_summary }}"
+          },
+          "matchingColumns": [
+            "id"
+          ],
+          "schema": [
+            {
+              "id": "chat_id",
+              "displayName": "chat_id",
+              "required": true,
+              "defaultMatch": false,
+              "display": true,
+              "type": "number",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "name",
+              "displayName": "name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "business_type",
+              "displayName": "business_type",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "service_requested",
+              "displayName": "service_requested",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "budget",
+              "displayName": "budget",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "timeline",
+              "displayName": "timeline",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "contact_detail",
+              "displayName": "contact_detail",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "interest_score",
+              "displayName": "interest_score",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "number",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "lead_temperature",
+              "displayName": "lead_temperature",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "requirement_summary",
+              "displayName": "requirement_summary",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "message_count",
+              "displayName": "message_count",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "number",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "last_interaction",
+              "displayName": "last_interaction",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "dateTime",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "created_at",
+              "displayName": "created_at",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "dateTime",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "updated_at",
+              "displayName": "updated_at",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "dateTime",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {
+          "replaceEmptyStrings": true
+        }
+      },
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.6,
+      "position": [
+        -1936,
+        -1888
+      ],
+      "id": "a7a686b6-cf90-45ea-b4a3-1b86dff32f0c",
+      "name": "Insert rows",
+      "credentials": {
+        "postgres": {
+          "id": "yLdE3TQmtiFTPkcy",
+          "name": "Postgres account 3"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "eee8bbc9-b11b-4856-9601-2040f8829eb6",
+              "leftValue": "={{ $json.user_count }}",
+              "rightValue": 0,
+              "operator": {
+                "type": "number",
+                "operation": "lte"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "looseTypeValidation": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.3,
+      "position": [
+        -3088,
+        -1760
+      ],
+      "id": "a65b6b70-8b15-4dbd-8955-4bfec2759f60",
+      "name": "Old User Or New user"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "027d6dea-5f2f-45d0-8682-8378846fe116",
+              "leftValue": "={{ $json.type }}",
+              "rightValue": "reply",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "looseTypeValidation": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.3,
+      "position": [
+        -1936,
+        -1536
+      ],
+      "id": "c1bc18e5-4c24-4f23-8cbc-16a06672ecd7",
+      "name": "Reply Or Update"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "027d6dea-5f2f-45d0-8682-8378846fe116",
+              "leftValue": "={{ $json.type }}",
+              "rightValue": "reply",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "looseTypeValidation": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.3,
+      "position": [
+        -2160,
+        -1888
+      ],
+      "id": "9d7d9b00-5ca7-45f3-bae0-5dda148d2a32",
+      "name": "Reply Or Quilified"
+    },
+    {
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "SELECT COUNT(*) AS user_count\nFROM telegram_leads\nWHERE chat_id ={{ $json.contacts[0].wa_id }} ;\n",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.6,
+      "position": [
+        -3312,
+        -1760
+      ],
+      "id": "998695e7-1521-496d-8063-768a7200c0d6",
+      "name": "User Identification",
+      "credentials": {
+        "postgres": {
+          "id": "yLdE3TQmtiFTPkcy",
+          "name": "Postgres account 3"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "operation": "select",
+        "schema": {
+          "__rl": true,
+          "mode": "list",
+          "value": "public"
+        },
+        "table": {
+          "__rl": true,
+          "value": "telegram_leads",
+          "mode": "list",
+          "cachedResultName": "telegram_leads"
+        },
+        "limit": 1,
+        "where": {
+          "values": [
+            {
+              "column": "chat_id",
+              "value": "={{ $('WhatsApp Trigger1').item.json.contacts[0].wa_id }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.postgresTool",
+      "typeVersion": 2.6,
+      "position": [
+        -2384,
+        -1312
+      ],
+      "id": "0b9b8e25-ca53-4226-b29c-3aa0bbfa9891",
+      "name": "Select rows from a table in Postgres",
+      "credentials": {
+        "postgres": {
+          "id": "yLdE3TQmtiFTPkcy",
+          "name": "Postgres account 3"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "const parsed = JSON.parse($json.output);\nreturn [{ json: parsed }];\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -2160,
+        -1536
+      ],
+      "id": "68869ed4-3c35-4bdc-bea2-fe6d000fb698",
+      "name": "Code in JavaScript1"
+    },
+    {
+      "parameters": {
+        "jsCode": "const parsed = JSON.parse($json.output);\nreturn [{ json: parsed }];\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -2448,
+        -1888
+      ],
+      "id": "ceab8a38-d170-46ef-aad4-b887b12ca5cd",
+      "name": "Code in JavaScript"
+    },
+    {
+      "parameters": {
+        "chatId": "h",
+        "text": "j",
+        "additionalFields": {}
+      },
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        -1712,
+        -1072
+      ],
+      "id": "9a48e0a8-b74f-4879-9307-7fd185f6d6fc",
+      "name": "Send a text message",
+      "webhookId": "20b488ae-e939-4a4e-b8f1-f0b635339be7"
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "leftValue": "={{ $json.output }}",
+                    "rightValue": 8,
+                    "operator": {
+                      "type": "number",
+                      "operation": "gt"
+                    },
+                    "id": "77660a63-b494-4270-abb5-3d2fe20af14c"
+                  }
+                ],
+                "combinator": "and"
+              }
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "1cc370d0-2244-4270-9d81-dfe55b70da98",
+                    "leftValue": "={{ $json.output }}",
+                    "rightValue": "",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": "="
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "9a167b1c-2230-4e24-b772-76e79d043840",
+                    "leftValue": "={{ $json.output }}",
+                    "rightValue": "",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              }
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.4,
+      "position": [
+        -2448,
+        -1136
+      ],
+      "id": "7619d37e-7903-44b4-8bca-c90360688bec",
+      "name": "Switch"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        -2864,
+        -896
+      ],
+      "id": "879b9b63-e666-4636-8b69-8827335538b2",
+      "name": "Chat Model"
+    },
+    {
+      "parameters": {
+        "jsonSchemaExample": ""
+      },
+      "type": "@n8n/n8n-nodes-langchain.outputParserStructured",
+      "typeVersion": 1.3,
+      "position": [
+        -2736,
+        -896
+      ],
+      "id": "23725470-3f3a-4ba2-9ca6-6a3ed5e63e30",
+      "name": "Structured Output Parser"
+    },
+    {
+      "parameters": {
+        "operation": "markAsRead",
+        "messageId": "={{ $('Get many messages').item.json.id }}"
+      },
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        -1936,
+        -1072
+      ],
+      "id": "e8246434-b289-403f-bdc8-2cee129a7632",
+      "name": "Mark a message as read",
+      "webhookId": "0f785a3a-aedd-4b1e-882c-7bd92f7895ce"
+    },
+    {
+      "parameters": {
+        "operation": "getAll",
+        "filters": {
+          "readStatus": "unread"
+        }
+      },
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        -3088,
+        -1120
+      ],
+      "id": "8f4e5c6f-e48c-43e9-b443-cbf66e81d600",
+      "name": "Get many messages",
+      "webhookId": "0aeb732e-bdc1-41d0-8cb8-4bf9c1d3c984"
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "hours"
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.3,
+      "position": [
+        -3312,
+        -1120
+      ],
+      "id": "a1726e7e-916d-45a8-bcc3-879e1aec7172",
+      "name": "Schedule Trigger"
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo",
+          "mode": "list",
+          "cachedResultName": "Leads Priority Database",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "gid=0",
+          "mode": "list",
+          "cachedResultName": "Leads High Priority",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo/edit#gid=0"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {},
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Name",
+              "displayName": "Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Phone no",
+              "displayName": "Phone no",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Email",
+              "displayName": "Email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Rating",
+              "displayName": "Rating",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Discription",
+              "displayName": "Discription",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -2160,
+        -1216
+      ],
+      "id": "df18752b-c850-4d45-9293-084c6ae804b1",
+      "name": "Append row in sheet"
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo",
+          "mode": "list",
+          "cachedResultName": "Leads Priority Database",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1487122070,
+          "mode": "list",
+          "cachedResultName": "Leads 5 - 6 Rating",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo/edit#gid=1487122070"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {},
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Name",
+              "displayName": "Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Phone no",
+              "displayName": "Phone no",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Email",
+              "displayName": "Email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Rating",
+              "displayName": "Rating",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Discription",
+              "displayName": "Discription",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -2160,
+        -832
+      ],
+      "id": "e1ac00fe-1e2b-499f-9292-3b43b4e04c4f",
+      "name": "Adding 6-7 R Leads to Data1"
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo",
+          "mode": "list",
+          "cachedResultName": "Leads Priority Database",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1870646221,
+          "mode": "list",
+          "cachedResultName": "Leads 7 - 8 Rating",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/13akeeCOLzkdXUPMV_MoPRRrCf6utTeVjPIUXp8BeBAo/edit#gid=1870646221"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {},
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Name",
+              "displayName": "Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Phone no",
+              "displayName": "Phone no",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Email",
+              "displayName": "Email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Rating",
+              "displayName": "Rating",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Discription",
+              "displayName": "Discription",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -2160,
+        -1024
+      ],
+      "id": "d4ab3e9f-8578-4619-a8fc-3c20f16528fb",
+      "name": "Adding 7-8 R Leads to Data1"
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "={{ $json.message.text }}",
+        "hasOutputParser": true,
+        "options": {
+          "systemMessage": ""
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        -2864,
+        -1120
+      ],
+      "id": "1b82ad87-7131-4c61-93bf-fe1268caef1d",
+      "name": "AI Agent1"
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "mode": "list",
+          "value": ""
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "list",
+          "value": ""
+        }
+      },
+      "id": "8b2ecb3e-a55d-4e1f-ad0a-051a35cf0e31",
+      "name": "Get Customer Data",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4,
+      "position": [
+        -864,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "functionCode": "const itemsFiltered = [];\n\nfor (const item of items) {\n  const customer = item.json;\n\n  const today = new Date();\n  const followUpDate = new Date(customer.follow_up_date);\n\n  if (\n    customer.status !== 'Completed' &&\n    followUpDate <= today\n  ) {\n    itemsFiltered.push({\n      json: customer\n    });\n  }\n}\n\nreturn itemsFiltered;"
+      },
+      "id": "f2101769-c7a2-4924-bc06-7feaf32aedea",
+      "name": "Check Follow-Up Customers",
+      "type": "n8n-nodes-base.function",
+      "typeVersion": 1,
+      "position": [
+        -608,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "functionCode": "return items.map(item => {\n  const customer = item.json;\n\n  const message = `Hi ${customer.name},\\n\\nThis is a quick follow-up regarding our previous conversation. We wanted to check if you need any assistance or would like to continue further.\\n\\nPlease let us know.\\n\\nBest Regards,\\nAI Automation Team`;\n\n  return {\n    json: {\n      ...customer,\n      message\n    }\n  };\n});"
+      },
+      "id": "013942f3-01ab-4432-a2a4-8a5d1718e922",
+      "name": "Generate AI Follow-Up Message",
+      "type": "n8n-nodes-base.function",
+      "typeVersion": 1,
+      "position": [
+        -352,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "string": [
+            {
+              "value1": "={{$json[\"preferred_channel\"]}}",
+              "value2": "WhatsApp"
+            }
+          ]
+        }
+      },
+      "id": "e8084f48-a8d3-4d12-8391-f44d03353b97",
+      "name": "Check Channel",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [
+        -112,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://graph.facebook.com/v19.0/YOUR_PHONE_NUMBER_ID/messages",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "httpBearerAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"messaging_product\": \"whatsapp\",\n  \"to\": \"{{$json[\"phone\"]}}\",\n  \"type\": \"text\",\n  \"text\": {\n    \"body\": \"{{$json[\"message\"]}}\"\n  }\n}",
+        "options": {}
+      },
+      "id": "7fb40905-12eb-4ddd-94fa-4b0eb0048cec",
+      "name": "Send WhatsApp Message",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "position": [
+        144,
+        112
+      ]
+    },
+    {
+      "parameters": {
+        "subject": "Follow-Up Regarding Your Inquiry",
+        "options": {}
+      },
+      "id": "74d70fc2-f926-4970-9a99-afade3944d7d",
+      "name": "Send Follow-Up Email",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2,
+      "position": [
+        144,
+        352
+      ],
+      "webhookId": "d8d08727-3781-4fdb-88a3-1ed965ba38f7"
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "mode": "list",
+          "value": ""
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "list",
+          "value": ""
+        }
+      },
+      "id": "264cae0d-4e10-456c-a21c-ec7bdd180645",
+      "name": "Log Follow-Up",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4,
+      "position": [
+        400,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "hours"
+            }
+          ]
+        }
+      },
+      "id": "160a524a-0ffc-42d3-a4b4-12957a858faa",
+      "name": "Schedule Trigger1",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1,
+      "position": [
+        -1104,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "height": 832,
+        "width": 2544
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        -1200,
+        -112
+      ],
+      "typeVersion": 1,
+      "id": "45221a91-2d22-4488-baa3-4649ccebfb99",
+      "name": "Sticky Note"
+    },
+    {
+      "parameters": {
+        "height": 1104,
+        "width": 2704
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        -3904,
+        -2224
+      ],
+      "typeVersion": 1,
+      "id": "fa926e3d-eaac-4507-b5d0-daa0a8c673c2",
+      "name": "Sticky Note1"
+    },
+    {
+      "parameters": {
+        "height": 592,
+        "width": 2160
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        -3696,
+        -400
+      ],
+      "typeVersion": 1,
+      "id": "d7f3a495-e52e-4dd4-944e-2ae95184c66f",
+      "name": "Sticky Note2"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Google Gemini Chat Model4": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent4",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent4": {
+      "main": [
+        [
+          {
+            "node": "Switch1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Switch5": {
+      "main": [
+        [
+          {
+            "node": "AI Agent4",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "AI Agent5",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "AI Agent2",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "AI Agent3",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent5": {
+      "main": [
+        [
+          {
+            "node": "Switch2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Adding 6-7 R Leads to Data4": {
+      "main": [
+        [
+          {
+            "node": "Create chat message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Adding 7-8 R Leads to Data4": {
+      "main": [
+        [
+          {
+            "node": "Create chat message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Append row in sheet4": {
+      "main": [
+        [
+          {
+            "node": "Create chat message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Switch1": {
+      "main": [
+        [
+          {
+            "node": "Append row in sheet4",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Adding 7-8 R Leads to Data4",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Adding 6-7 R Leads to Data4",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Switch4": {
+      "main": [
+        [
+          {
+            "node": "Append row in sheet3",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Adding 7-8 R Leads to Data3",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Adding 6-7 R Leads to Data3",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Append row in sheet3": {
+      "main": [
+        [
+          {
+            "node": "Create chat message3",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Adding 6-7 R Leads to Data3": {
+      "main": [
+        [
+          {
+            "node": "Create chat message3",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Adding 7-8 R Leads to Data3": {
+      "main": [
+        [
+          {
+            "node": "Create chat message3",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Switch3": {
+      "main": [
+        [
+          {
+            "node": "Append row in sheet2",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Adding 7-8 R Leads to Data2",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Adding 6-7 R Leads to Data2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Append row in sheet2": {
+      "main": [
+        [
+          {
+            "node": "Create chat message2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Adding 6-7 R Leads to Data2": {
+      "main": [
+        [
+          {
+            "node": "Create chat message2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Adding 7-8 R Leads to Data2": {
+      "main": [
+        [
+          {
+            "node": "Create chat message2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Switch2": {
+      "main": [
+        [
+          {
+            "node": "Append row in sheet1",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Adding 7-8 R Leads to Data",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Adding 6-7 R Leads to Data",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Append row in sheet1": {
+      "main": [
+        [
+          {
+            "node": "Create chat message1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Adding 6-7 R Leads to Data": {
+      "main": [
+        [
+          {
+            "node": "Create chat message1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Adding 7-8 R Leads to Data": {
+      "main": [
+        [
+          {
+            "node": "Create chat message1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent3": {
+      "main": [
+        [
+          {
+            "node": "Switch4",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model3": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent3",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent2": {
+      "main": [
+        [
+          {
+            "node": "Switch3",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model2": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent2",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model1": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent5",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Switch5",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Create chat message3": {
+      "main": [
+        [
+          {
+            "node": "Send message to manager1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Create chat message": {
+      "main": [
+        [
+          {
+            "node": "Send message to manager",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Create chat message1": {
+      "main": [
+        [
+          {
+            "node": "Send reply1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Final msg": {
+      "main": [
+        [
+          {
+            "node": "Send message to manager",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Create chat message2": {
+      "main": [
+        [
+          {
+            "node": "Send reply",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "WhatsApp Trigger1": {
+      "main": [
+        [
+          {
+            "node": "User Identification",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Query Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Query Agent": {
+      "main": [
+        [
+          {
+            "node": "Code in JavaScript",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "New User Chat Memory": {
+      "ai_memory": [
+        [
+          {
+            "node": "Query Agent",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Edit Fields": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Chat Model1": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent": {
+      "main": [
+        [
+          {
+            "node": "Code in JavaScript1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Update rows in a table": {
+      "main": [
+        [
+          {
+            "node": "Send message to manager1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Insert rows": {
+      "main": [
+        [
+          {
+            "node": "Final msg",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Old User Or New user": {
+      "main": [
+        [
+          {
+            "node": "Query Agent",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Edit Fields",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Reply Or Update": {
+      "main": [
+        [
+          {
+            "node": "Send reply",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Update rows in a table",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Reply Or Quilified": {
+      "main": [
+        [
+          {
+            "node": "Send reply1",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Insert rows",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "User Identification": {
+      "main": [
+        [
+          {
+            "node": "Old User Or New user",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Select rows from a table in Postgres": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code in JavaScript1": {
+      "main": [
+        [
+          {
+            "node": "Reply Or Update",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code in JavaScript": {
+      "main": [
+        [
+          {
+            "node": "Reply Or Quilified",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send a text message": {
+      "main": [
+        [
+          {
+            "node": "Send reply1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Switch": {
+      "main": [
+        [
+          {
+            "node": "Append row in sheet",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Adding 7-8 R Leads to Data1",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Adding 6-7 R Leads to Data1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Mark a message as read": {
+      "main": [
+        [
+          {
+            "node": "Send a text message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get many messages": {
+      "main": [
+        [
+          {
+            "node": "AI Agent1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Schedule Trigger": {
+      "main": [
+        [
+          {
+            "node": "Get many messages",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Append row in sheet": {
+      "main": [
+        [
+          {
+            "node": "Mark a message as read",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Adding 6-7 R Leads to Data1": {
+      "main": [
+        [
+          {
+            "node": "Mark a message as read",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Adding 7-8 R Leads to Data1": {
+      "main": [
+        [
+          {
+            "node": "Mark a message as read",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent1",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Structured Output Parser": {
+      "ai_outputParser": [
+        [
+          {
+            "node": "AI Agent1",
+            "type": "ai_outputParser",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent1": {
+      "main": [
+        [
+          {
+            "node": "Switch",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get Customer Data": {
+      "main": [
+        [
+          {
+            "node": "Check Follow-Up Customers",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Check Follow-Up Customers": {
+      "main": [
+        [
+          {
+            "node": "Generate AI Follow-Up Message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Generate AI Follow-Up Message": {
+      "main": [
+        [
+          {
+            "node": "Check Channel",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Check Channel": {
+      "main": [
+        [
+          {
+            "node": "Send WhatsApp Message",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Send Follow-Up Email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send WhatsApp Message": {
+      "main": [
+        [
+          {
+            "node": "Log Follow-Up",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send Follow-Up Email": {
+      "main": [
+        [
+          {
+            "node": "Log Follow-Up",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Schedule Trigger1": {
+      "main": [
+        [
+          {
+            "node": "Get Customer Data",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "c356751b-4424-48a0-92d6-f211d69a59c9",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "2b3dee14923a31b66d7e98b61429de508ada10f478554bf89fb2d494829dab8e"
+  },
+  "id": "uWURHwg2I8P83vje",
+  "tags": []
+}
